@@ -153,9 +153,39 @@ export const libraryLetters = [
  * { label: "Name of the thing", url: "https://…", note: "Optional short note" }
  */
 export const affiliateLinks = {
-  books: [],
-  artSupplies: [],
-  cozyPajamas: [],
-  familyGames: [],
-  winterFun: [],
+  books: [
+    {
+      label: "Christmas picture books for kids",
+      url: "https://www.amazon.ca/s?k=christmas+picture+books+for+kids&tag=hollyberry0f3-20",
+      note: "Amazon.ca search",
+    },
+  ],
+  artSupplies: [
+    {
+      label: "Christmas art supplies for kids",
+      url: "https://www.amazon.ca/s?k=christmas+art+supplies+for+kids&tag=hollyberry0f3-20",
+      note: "Amazon.ca search",
+    },
+  ],
+  cozyPajamas: [
+    {
+      label: "Cozy holiday pajamas for kids",
+      url: "https://www.amazon.ca/s?k=kids+cozy+holiday+pajamas&tag=hollyberry0f3-20",
+      note: "Amazon.ca search",
+    },
+  ],
+  familyGames: [
+    {
+      label: "Family Christmas board games",
+      url: "https://www.amazon.ca/s?k=family+christmas+board+games&tag=hollyberry0f3-20",
+      note: "Amazon.ca search",
+    },
+  ],
+  winterFun: [
+    {
+      label: "Winter fun for kids",
+      url: "https://www.amazon.ca/s?k=kids+winter+outdoor+fun&tag=hollyberry0f3-20",
+      note: "Amazon.ca search",
+    },
+  ],
 };

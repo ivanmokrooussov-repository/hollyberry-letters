@@ -213,7 +213,8 @@ export const fr = {
     ],
     comingSoon: "Les liens de magasinage arrivent bientôt.",
     disclosureTitle: "Divulgation des liens affiliés",
-    disclosure: "Certains liens de cette page peuvent être des liens affiliés. Si vous achetez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Quand ils sont publiés, ces liens sont destinés aux parents et portent l’attribut rel=\"sponsored\". Ils n’apparaissent jamais dans une lettre, ni dans un texte à lire à un enfant comme s’il venait du père Noël.",
+    disclosure: "Les liens de magasinage de cette page mènent à des recherches sur Amazon.ca. Ce sont des liens affiliés. Si vous achetez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Ils sont destinés aux parents, portent l’attribut rel=\"sponsored\" et s’ouvrent dans un nouvel onglet. Ils n’apparaissent jamais dans une lettre, ni dans un texte à lire à un enfant comme s’il venait du père Noël.",
+    amazon: "En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. As an Amazon Associate I earn from qualifying purchases.",
     disclosureLink: "Lire la divulgation complète",
     categories: {
       books: {
@@ -513,8 +514,8 @@ export const fr = {
       {
         heading: "Quand un lien est affilié",
         paragraphs: [
-          "Si nous ajoutons un lien de magasin, il peut s’agir d’un lien affilié. Si vous achetez par ce lien, nous pouvons recevoir une commission. Vous ne payez pas plus cher pour autant. Le lien est marqué pour les navigateurs avec rel=\"sponsored noopener\".",
-          "Pour l’instant, ces listes peuvent être vides. Une liste vide s’affiche comme « bientôt », et non comme une fausse boutique.",
+          "Les liens d’idées de cadeaux sont des recherches sur Amazon.ca. Si vous achetez par l’un d’eux, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. As an Amazon Associate I earn from qualifying purchases. Chaque lien porte rel=\"sponsored noopener\" et s’ouvre dans un nouvel onglet.",
+          "Une catégorie sans lien afficherait « bientôt », et non une fausse boutique. Ces liens ne sont jamais placés dans une lettre.",
         ],
         list: [],
       },

@@ -213,7 +213,8 @@ export const de = {
     ],
     comingSoon: "Shop-Links folgen demnächst.",
     disclosureTitle: "Hinweis zu Partnerlinks",
-    disclosure: "Manche Links auf dieser Seite können Partnerlinks sein. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Veröffentlichte Links sind für Eltern gedacht und tragen rel=\"sponsored\". Sie stehen nie in einem Brief und nie in einem Satz, der einem Kind vorgelesen wird, als käme er vom Weihnachtsmann.",
+    disclosure: "Die Shop-Links auf dieser Seite führen zu Suchergebnissen auf Amazon.ca. Es sind Partnerlinks. Wenn Sie darüber kaufen, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Sie sind für Eltern gedacht, tragen rel=\"sponsored\" und öffnen einen neuen Tab. Sie stehen nie in einem Brief und nie in einem Satz, der einem Kind vorgelesen wird, als käme er vom Weihnachtsmann.",
+    amazon: "Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. As an Amazon Associate I earn from qualifying purchases.",
     disclosureLink: "Den vollständigen Hinweis lesen",
     categories: {
       books: {
@@ -513,8 +514,8 @@ export const de = {
       {
         heading: "Wann ein Link ein Partnerlink ist",
         paragraphs: [
-          "Wenn wir einen Shop-Link ergänzen, kann es ein Partnerlink sein. Kaufen Sie darüber, erhalten wir möglicherweise eine Provision. Sie zahlen deswegen nicht mehr. Der Link ist für Browser mit rel=\"sponsored noopener\" gekennzeichnet.",
-          "Im Moment können diese Listen leer sein. Eine leere Liste erscheint als „Demnächst“, nicht als unechter Shop.",
+          "Die Links bei den Geschenkideen sind Suchen auf Amazon.ca. Kaufen Sie darüber, erhalten wir möglicherweise eine Provision, ohne Mehrkosten für Sie. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. As an Amazon Associate I earn from qualifying purchases. Jeder Link trägt rel=\"sponsored noopener\" und öffnet einen neuen Tab.",
+          "Eine Kategorie ohne Link würde „Demnächst“ zeigen, keinen unechten Shop. Diese Links stehen nie in einem Brief.",
         ],
         list: [],
       },

@@ -213,7 +213,8 @@ export const en = {
     ],
     comingSoon: "Shop links are coming soon.",
     disclosureTitle: "Affiliate disclosure",
-    disclosure: "Some links on this page may be affiliate links. If you buy through them, we may earn a commission, at no extra cost to you. Links, when they are published, are labeled for parents and use rel=\"sponsored\". They never appear inside a letter or in words meant to be read to a child as if they came from Santa.",
+    disclosure: "The shop links on this page go to Amazon.ca search results. They are affiliate links. If you buy through them, we may earn a commission, at no extra cost to you. They are marked for parents with rel=\"sponsored\" and open in a new tab. They never appear inside a letter or in words meant to be read to a child as if they came from Santa.",
+    amazon: "As an Amazon Associate I earn from qualifying purchases.",
     disclosureLink: "Read the full disclosure",
     categories: {
       books: {
@@ -513,8 +514,8 @@ export const en = {
       {
         heading: "When a link is an affiliate link",
         paragraphs: [
-          "If we add a shop link, it may be an affiliate link. If you buy through it, we may earn a commission. You do not pay extra because of that. The link is marked for browsers with rel=\"sponsored noopener\".",
-          "Right now those lists may be empty. An empty list is shown as “coming soon”, not as a fake shop.",
+          "The gift-ideas links are Amazon.ca searches. If you buy through one, we may earn a commission, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Each link is marked with rel=\"sponsored noopener\" and opens in a new tab.",
+          "A category with no link would say “coming soon” rather than show a fake shop. These links are never placed inside a letter.",
         ],
         list: [],
       },
