@@ -27,14 +27,14 @@ Direct Upload (what this site is set up for):
 1. Run `npm run build`.
 2. In the Cloudflare dashboard, go to **Workers & Pages** → **Create** → **Pages** → **Upload assets**.
 3. Upload the **`dist`** folder (the files inside it, not a zip of the whole project).
-4. Name the project `hollyberry-letters` so the address stays `https://hollyberry-letters.pages.dev`.
+4. Name the project `hollyberry-letters`, then attach the custom domain `hollyberryletters.com`.
 
 If you later connect the Git repository instead of uploading by hand, use the same two settings:
 
 - Build command: `npm run build`
 - Build output directory: `dist`
 
-If you add a custom domain, change `site.url` in `site.config.mjs` and build again. That updates the sitemap and the link previews.
+The public address is already `https://hollyberryletters.com` in `site.config.mjs`. A rebuild updates the sitemap, canonical links, and link previews.
 
 ## The file you edit
 
@@ -48,8 +48,8 @@ Almost every business change lives in **`site.config.mjs`**.
 | Santa’s Special Surprise ($7.99) | `gumroad.surprise` | “Coming soon” |
 | Santa’s Magical Message (audio/video) | `gumroad.magicalMessage` | “Coming soon” (leave this empty until the message exists) |
 | Shop links on Gift ideas | `affiliateLinks` | The category stays, and the line says “coming soon” |
-| Contact address | `contactEmail` | Already set to `ivanmokrooussov@gmail.com` |
-| Public site address | `site.url` | Already `https://hollyberry-letters.pages.dev` |
+| Contact address | `contactEmail` | Already set to `hello@hollyberryletters.com` |
+| Public site address | `site.url` | Already `https://hollyberryletters.com` |
 | Order-by day | `orderByMonth`, `orderByDay`, `seasonYear` | December 23, 2026 |
 | How fast letters go out | `deliveryHours` | 24 |
 | How long letter details are kept | `retentionDays` | 60 days |

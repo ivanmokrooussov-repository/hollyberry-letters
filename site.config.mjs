@@ -11,8 +11,8 @@
 export const site = {
   name: "Hollyberry Letters",
   /** Public site address. No slash at the end. Change this if you add a custom domain, then rebuild. */
-  url: "https://hollyberry-letters.pages.dev",
-  contactEmail: "ivanmokrooussov@gmail.com",
+  url: "https://hollyberryletters.com",
+  contactEmail: "hello@hollyberryletters.com",
   /** Personalized letters are emailed within this many hours. */
   deliveryHours: 24,
   /** Order-by day for delivery before Christmas. Month is 1–12. */
