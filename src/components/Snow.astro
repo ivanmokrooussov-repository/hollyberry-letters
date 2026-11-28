@@ -1,0 +1,12 @@
+---
+const { fixed = false } = Astro.props;
+const count = fixed ? 16 : 12;
+---
+
+<div class:list={["snow", { "snow-fixed": fixed }]} aria-hidden="true">
+  {
+    Array.from({ length: count }, (_, i) => (
+      <span style={`--i:${i};--s:${4 + (i % 4)}px`} />
+    ))
+  }
+</div>

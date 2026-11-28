@@ -1,0 +1,22 @@
+{
+  "name": "hollyberry-letters",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 node scripts/check-i18n.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "astro preview",
+    "prepare-art": "node scripts/prepare-art.mjs",
+    "check:i18n": "node scripts/check-i18n.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.2.5",
+    "@fontsource/great-vibes": "^5.2.5",
+    "@fontsource/source-sans-3": "^5.2.5",
+    "astro": "^5.15.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.4"
+  }
+}

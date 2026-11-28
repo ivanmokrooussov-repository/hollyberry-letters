@@ -1,0 +1,42 @@
+---
+import Layout from "../components/Layout.astro";
+import { dictionaries } from "../i18n/index.js";
+import { formatOrderBy, withVars } from "../lib/format.js";
+import { localeMeta, pagePath } from "../lib/routes.js";
+import { locales, site } from "../lib/site.js";
+
+const copy = withVars(dictionaries.en, {
+  date: formatOrderBy("en"),
+  hours: String(site.deliveryHours),
+  days: String(site.retentionDays),
+  email: site.contactEmail,
+  year: String(site.seasonYear),
+});
+---
+
+<Layout
+  locale="en"
+  pageId="missing"
+  copy={copy}
+  noindex
+  title={`${copy.notFound.title} · Hollyberry Letters`}
+  description={copy.notFound.lead}
+>
+  <section class="section page-intro">
+    <div class="wrap">
+      <h1>{copy.notFound.title}</h1>
+      <p class="lede">{copy.notFound.lead}</p>
+      <ul class="home-links">
+        {
+          locales.map((code) => (
+            <li>
+              <a href={pagePath(code, "home")} hreflang={localeMeta[code].htmlLang} lang={localeMeta[code].htmlLang}>
+                {dictionaries[code].notFound.home}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Layout>

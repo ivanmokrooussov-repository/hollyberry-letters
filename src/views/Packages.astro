@@ -1,0 +1,27 @@
+---
+import PackageCards from "../components/PackageCards.astro";
+import { pagePath } from "../lib/routes.js";
+import { gumroadUrl, packages } from "../lib/site.js";
+
+const { locale, copy } = Astro.props;
+const anyLive = packages.some((item) => gumroadUrl(item.gumroadKey));
+---
+
+<section class="section page-intro">
+  <div class="wrap">
+    <h1>{copy.nav.packages}</h1>
+    <p class="lede">{copy.packages.intro}</p>
+    <p class="deadline">{copy.home.deadline}</p>
+    <p>{copy.packages.giftLine}</p>
+    <p class="fine">{copy.price.usd}</p>
+    <PackageCards locale={locale} copy={copy} />
+    <div class="note" style="margin-top:1.4rem">
+      <h2>{copy.packages.checkoutTitle}</h2>
+      <p>{copy.packages.checkout}</p>
+      {!anyLive && <p>{copy.packages.checkoutSoon}</p>}
+      <p>
+        <a href={`${pagePath(locale, "home")}#samples`}>{copy.packages.seeSamples}</a>
+      </p>
+    </div>
+  </div>
+</section>

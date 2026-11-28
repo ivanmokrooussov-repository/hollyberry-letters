@@ -1,0 +1,24 @@
+---
+import { Picture } from "astro:assets";
+
+const {
+  src,
+  alt = "",
+  widths,
+  sizes,
+  loading = "lazy",
+  fetchpriority,
+  quality = 72,
+} = Astro.props;
+---
+
+<Picture
+  src={src}
+  alt={alt}
+  widths={widths}
+  sizes={sizes}
+  formats={["avif", "webp"]}
+  quality={quality}
+  loading={loading}
+  fetchpriority={fetchpriority}
+/>

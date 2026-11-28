@@ -1,0 +1,56 @@
+---
+import { pagePath } from "../lib/routes.js";
+import { site } from "../lib/site.js";
+
+const { locale, pageId, copy } = Astro.props;
+const doc = pageId === "privacy" ? copy.privacy : pageId === "terms" ? copy.terms : copy.affiliate;
+const mail = `mailto:${site.contactEmail}`;
+---
+
+<article class="section page-intro">
+  <div class="wrap prose">
+    <p class="template-banner">{copy.legal.template}</p>
+    <h1>{doc.title}</h1>
+    <p class="fine">{doc.updated}</p>
+    {doc.intro.map((paragraph) => <p>{paragraph}</p>)}
+    {
+      doc.sections.map((section) => (
+        <section>
+          <h2>{section.heading}</h2>
+          {section.paragraphs.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+          {section.list.length > 0 && (
+            <ul>
+              {section.list.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))
+    }
+    {
+      pageId === "privacy" && (
+        <>
+          <h2>{copy.privacy.resourcesTitle}</h2>
+          <ul>
+            {copy.privacy.resources.map((item) => (
+              <li>
+                <a href={item.url} rel="noopener noreferrer" target="_blank">
+                  {item.label}
+                  <span class="visually-hidden"> {copy.price.newTab}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+    <p>
+      {doc.contactLead}{" "}
+      <a href={mail}>{site.contactEmail}</a>
+    </p>
+    {pageId !== "privacy" && <p><a href={pagePath(locale, "privacy")}>{copy.footer.privacy}</a></p>}
+  </div>
+</article>

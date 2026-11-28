@@ -1,0 +1,41 @@
+---
+import BuyLink from "./BuyLink.astro";
+import { formatMoney } from "../lib/format.js";
+import { gumroadUrl, packages } from "../lib/site.js";
+
+const { locale, copy } = Astro.props;
+---
+
+<div class="cards">
+  {
+    packages.map((item) => {
+      const text = copy.packages.items[item.id];
+      if (!text) throw new Error(`Missing package text for ${item.id}`);
+      const href = gumroadUrl(item.gumroadKey);
+      return (
+        <article class:list={["card", { "card-featured": item.featured }]} id={`package-${item.id}`}>
+          <p class="badge">{text.badge}</p>
+          {item.featured && <p class="ribbon">{copy.packages.ribbon}</p>}
+          <h3>{text.name}</h3>
+          {item.priceUsd == null ? (
+            <p class="price">{copy.price.soon}</p>
+          ) : (
+            <p class="price">{formatMoney(locale, item.priceUsd)}</p>
+          )}
+          <p>{text.summary}</p>
+          <ul class="points">
+            {text.points.map((point) => (
+              <li>{point}</li>
+            ))}
+          </ul>
+          <BuyLink
+            href={href}
+            label={item.priceUsd === 0 ? copy.price.getFree : copy.price.buy}
+            soon={copy.price.soon}
+            newTab={copy.price.newTab}
+          />
+        </article>
+      );
+    })
+  }
+</div>

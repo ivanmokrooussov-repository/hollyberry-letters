@@ -1,0 +1,48 @@
+---
+import Layout from "../components/Layout.astro";
+import { dictionaries } from "../i18n/index.js";
+import { formatOrderBy, withVars } from "../lib/format.js";
+import { allRoutes } from "../lib/routes.js";
+import { site } from "../lib/site.js";
+import Contact from "../views/Contact.astro";
+import GiftIdeas from "../views/GiftIdeas.astro";
+import Home from "../views/Home.astro";
+import Legal from "../views/Legal.astro";
+import Library from "../views/Library.astro";
+import Packages from "../views/Packages.astro";
+import Story from "../views/Story.astro";
+
+export function getStaticPaths() {
+  return allRoutes().map(({ locale, pageId, param }) => ({
+    params: { slug: param },
+    props: { locale, pageId },
+  }));
+}
+
+const { locale, pageId } = Astro.props;
+const copy = withVars(dictionaries[locale], {
+  date: formatOrderBy(locale),
+  hours: String(site.deliveryHours),
+  days: String(site.retentionDays),
+  email: site.contactEmail,
+  year: String(site.seasonYear),
+});
+
+const views = {
+  home: Home,
+  library: Library,
+  packages: Packages,
+  "gift-ideas": GiftIdeas,
+  privacy: Legal,
+  terms: Legal,
+  affiliate: Legal,
+  contact: Contact,
+  "story-magical": Story,
+  "story-tell": Story,
+};
+const View = views[pageId];
+---
+
+<Layout locale={locale} pageId={pageId} copy={copy}>
+  <View locale={locale} pageId={pageId} copy={copy} />
+</Layout>
