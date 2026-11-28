@@ -1,0 +1,14 @@
+---
+const { href, label, soon, newTab } = Astro.props;
+---
+
+{
+  href ? (
+    <a class="btn btn-primary" href={href} target="_blank" rel="noopener noreferrer">
+      {label}
+      <span class="visually-hidden"> {newTab}</span>
+    </a>
+  ) : (
+    <span class="btn btn-soon">{soon}</span>
+  )
+}

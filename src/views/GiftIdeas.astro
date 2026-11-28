@@ -1,0 +1,66 @@
+---
+import Art from "../components/Art.astro";
+import Snow from "../components/Snow.astro";
+import { art } from "../lib/images.js";
+import { pagePath } from "../lib/routes.js";
+import { cleanAffiliates } from "../lib/site.js";
+
+const { locale, copy } = Astro.props;
+const keys = ["books", "artSupplies", "cozyPajamas", "familyGames", "winterFun"];
+---
+
+<section class="section page-intro">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">{copy.gifts.eyebrow}</p>
+      <h1>{copy.gifts.title}</h1>
+      {copy.gifts.intro.map((paragraph) => <p class="lede">{paragraph}</p>)}
+    </div>
+    <div class="frame">
+      <Art
+        src={art.pond}
+        alt={copy.home.pondAlt}
+        widths={[640, 1100]}
+        sizes="(min-width: 900px) 42vw, 100vw"
+        quality={68}
+      />
+      <Snow />
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:1.6rem">
+    <div class="disclosure">
+      <h2>{copy.gifts.disclosureTitle}</h2>
+      <p>{copy.gifts.disclosure}</p>
+      <p><a href={pagePath(locale, "affiliate")}>{copy.gifts.disclosureLink}</a></p>
+    </div>
+    <div class="gift-grid" style="margin-top:1.2rem">
+      {
+        keys.map((key) => {
+          const links = cleanAffiliates[key];
+          const text = copy.gifts.categories[key];
+          return (
+            <article class="gift-card">
+              <h3>{text.title}</h3>
+              <p>{text.body}</p>
+              {links.length === 0 ? (
+                <p class="fine">{copy.gifts.comingSoon}</p>
+              ) : (
+                <ul class="link-list">
+                  {links.map((link) => (
+                    <li>
+                      <a href={link.url} rel="sponsored noopener noreferrer" target="_blank">
+                        {link.label}
+                        <span class="visually-hidden"> {copy.price.newTab}</span>
+                      </a>
+                      {link.note && <span class="fine"> {link.note}</span>}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>

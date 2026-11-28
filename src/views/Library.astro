@@ -1,0 +1,69 @@
+---
+import Art from "../components/Art.astro";
+import BuyLink from "../components/BuyLink.astro";
+import { formatMoney } from "../lib/format.js";
+import { getPreview } from "../lib/images.js";
+import { pagePath } from "../lib/routes.js";
+import { letterBuyUrl, libraryLetters, loc } from "../lib/site.js";
+
+const { locale, copy } = Astro.props;
+---
+
+<section class="section page-intro">
+  <div class="wrap">
+    <h1>{copy.library.title}</h1>
+    <p class="lede">{copy.library.intro}</p>
+    <p class="fine">{copy.library.sampleNote}</p>
+    {
+      libraryLetters.length === 0 ? (
+        <p>{copy.library.empty}</p>
+      ) : (
+        <div class="library-list">
+          {libraryLetters.map((letter) => {
+            const href = letterBuyUrl(letter);
+            return (
+              <article class="library-card">
+                <h2>{loc(letter.title, locale)}</h2>
+                <p class="price">{formatMoney(locale, letter.priceUsd)}</p>
+                <p>{loc(letter.summary, locale)}</p>
+                <div class="shots">
+                  {letter.previews.map((stem, index) => (
+                    <figure class="letter-shot">
+                      <Art
+                        src={getPreview(stem)}
+                        alt={
+                          index === 0
+                            ? loc(letter.alt, locale)
+                            : `${loc(letter.alt, locale)} (${index + 1})`
+                        }
+                        widths={[420, 800]}
+                        sizes="(min-width: 800px) 640px, 92vw"
+                        quality={78}
+                      />
+                    </figure>
+                  ))}
+                </div>
+                <p class="fine">{copy.samples.paper}</p>
+                <p>
+                  <a href={letter.samplePdf} download type="application/pdf">
+                    {copy.samples.download}
+                  </a>
+                </p>
+                <BuyLink
+                  href={href}
+                  label={copy.price.buy}
+                  soon={copy.price.soon}
+                  newTab={copy.price.newTab}
+                />
+              </article>
+            );
+          })}
+        </div>
+      )
+    }
+    <p>
+      {copy.library.personalCta}{" "}
+      <a href={pagePath(locale, "packages")}>{copy.library.personalLink}</a>
+    </p>
+  </div>
+</section>

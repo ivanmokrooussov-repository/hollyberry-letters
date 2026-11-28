@@ -1,0 +1,46 @@
+---
+import Art from "./Art.astro";
+import { art } from "../lib/images.js";
+import { pagePath } from "../lib/routes.js";
+
+const { locale, copy } = Astro.props;
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="reindeer-sky">
+    <Art src={art.reindeerFull} alt="" widths={[800, 1400]} sizes="100vw" quality={70} />
+  </div>
+  <div class="wrap">
+    <p class="footer-brand">Hollyberry Letters · Gatineau, Québec</p>
+    <p class="fine">{copy.footer.rights}</p>
+    <div class="footer-grid">
+      <div>
+        <h2>{copy.footer.shop}</h2>
+        <ul>
+          <li><a href={pagePath(locale, "library")}>{copy.nav.library}</a></li>
+          <li><a href={pagePath(locale, "packages")}>{copy.nav.packages}</a></li>
+          <li><a href={pagePath(locale, "gift-ideas")}>{copy.nav.gifts}</a></li>
+          <li><a href={pagePath(locale, "contact")}>{copy.nav.contact}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{copy.footer.read}</h2>
+        <ul>
+          <li><a href={pagePath(locale, "story-magical")}>{copy.footer.storyMagical}</a></li>
+          <li><a href={pagePath(locale, "story-tell")}>{copy.footer.storyTell}</a></li>
+          <li><a href={`${pagePath(locale, "home")}#faq`}>{copy.footer.faq}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{copy.footer.policies}</h2>
+        <ul>
+          <li><a href={pagePath(locale, "privacy")} rel="privacy-policy">{copy.footer.privacy}</a></li>
+          <li><a href={pagePath(locale, "terms")} rel="terms-of-service">{copy.footer.terms}</a></li>
+          <li><a href={pagePath(locale, "affiliate")}>{copy.footer.affiliate}</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© {year} Hollyberry Letters · Gatineau, Québec</p>
+  </div>
+</footer>

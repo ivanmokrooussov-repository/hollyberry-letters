@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.astro/
+.tmp-previews/
+.DS_Store
+*.log

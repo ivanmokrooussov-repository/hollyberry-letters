@@ -1,0 +1,21 @@
+---
+import { pagePath } from "../lib/routes.js";
+import { site } from "../lib/site.js";
+
+const { locale, copy } = Astro.props;
+---
+
+<section class="section page-intro">
+  <div class="wrap">
+    <p class="eyebrow">{copy.contact.eyebrow}</p>
+    <h1>{copy.contact.title}</h1>
+    <div class="contact-card">
+      <p class="lede">{copy.contact.intro}</p>
+      <p>
+        <a class="mail" href={`mailto:${site.contactEmail}`}>{copy.contact.cta} {site.contactEmail}</a>
+      </p>
+      <p>{copy.contact.response}</p>
+      <p><a href={pagePath(locale, "privacy")}>{copy.contact.privacy}</a></p>
+    </div>
+  </div>
+</section>

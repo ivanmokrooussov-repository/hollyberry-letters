@@ -1,0 +1,133 @@
+---
+import Art from "../components/Art.astro";
+import PackageCards from "../components/PackageCards.astro";
+import SampleCards from "../components/SampleCards.astro";
+import Snow from "../components/Snow.astro";
+import { art } from "../lib/images.js";
+import { pagePath } from "../lib/routes.js";
+
+const { locale, copy } = Astro.props;
+---
+
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">{copy.home.eyebrow}</p>
+      <h1>{copy.home.title}</h1>
+      <p class="lede">{copy.home.lede}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href={pagePath(locale, "packages")}>{copy.home.primaryCta}</a>
+        <a class="btn btn-ghost" href="#samples">{copy.home.secondaryCta}</a>
+      </div>
+      <p class="deadline">{copy.home.deadline}</p>
+      <p class="fine">{copy.home.forParents}</p>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <Art
+          src={art.village}
+          alt={copy.home.heroAlt}
+          widths={[640, 1100, 1600]}
+          sizes="(min-width: 900px) 48vw, 100vw"
+          loading="eager"
+          fetchpriority="high"
+          quality={68}
+        />
+        <Snow />
+      </div>
+      <div class="sprig">
+        <Art src={art.holly} alt="" widths={[220, 420]} sizes="220px" quality={75} />
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="section">
+  <div class="reindeer">
+    <Art src={art.reindeerBand} alt="" widths={[700, 1200]} sizes="(min-width: 900px) 980px, 100vw" quality={70} />
+  </div>
+</div>
+
+<section class="section" id="how">
+  <div class="wrap split">
+    <div>
+      <h2>{copy.home.howTitle}</h2>
+      <p class="lede">{copy.home.howIntro}</p>
+      <ol class="steps">
+        {
+          copy.home.steps.map((step) => (
+            <li>
+              <h3>{step.title}</h3>
+              <p>{step.body}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+    <div class="frame">
+      <Art
+        src={art.pond}
+        alt={copy.home.pondAlt}
+        widths={[640, 1100]}
+        sizes="(min-width: 900px) 42vw, 100vw"
+        quality={68}
+      />
+      <Snow />
+    </div>
+  </div>
+</section>
+
+<section class="section" id="letter-packages">
+  <div class="wrap">
+    <h2>{copy.home.packagesTitle}</h2>
+    <p class="lede">{copy.home.packagesIntro}</p>
+    <p class="fine">{copy.price.usd}</p>
+    <PackageCards locale={locale} copy={copy} />
+  </div>
+</section>
+
+<section class="section" id="samples">
+  <div class="wrap">
+    <h2>{copy.home.samplesTitle}</h2>
+    <p class="lede">{copy.home.samplesIntro}</p>
+    <SampleCards copy={copy} />
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>{copy.home.studioTitle}</h2>
+    <p class="lede">{copy.home.studioIntro}</p>
+    <ul class="home-links">
+      <li><a href={pagePath(locale, "story-magical")}>{copy.footer.storyMagical}</a></li>
+      <li><a href={pagePath(locale, "story-tell")}>{copy.footer.storyTell}</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap prose">
+    <h2>{copy.home.faqTitle}</h2>
+    {
+      copy.home.faqs.map((item) => (
+        <details class="faq">
+          <summary>
+            <h3>{item.q}</h3>
+          </summary>
+          <p>{item.a}</p>
+        </details>
+      ))
+    }
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap plate">
+    <h2>{copy.home.closeTitle}</h2>
+    <p class="lede">{copy.home.closeBody}</p>
+    <p class="deadline">{copy.home.deadline}</p>
+    <div class="actions">
+      <a class="btn btn-primary" href={pagePath(locale, "packages")}>{copy.home.closeCta}</a>
+    </div>
+  </div>
+</section>

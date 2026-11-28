@@ -1,0 +1,45 @@
+---
+import Art from "./Art.astro";
+import { getPreview } from "../lib/images.js";
+import { samples } from "../lib/site.js";
+
+const { copy } = Astro.props;
+---
+
+<div class="samples">
+  {
+    samples.map((sample) => {
+      const text = copy.samples.items[sample.id];
+      if (!text) throw new Error(`Missing sample text for ${sample.id}`);
+      if (text.pages.length !== sample.previews.length) {
+        throw new Error(`Sample ${sample.id} has ${sample.previews.length} previews but ${text.pages.length} captions`);
+      }
+      return (
+        <article class:list={["sample", { "sample-wide": sample.previews.length > 1 }]}>
+          <h3>{text.title}</h3>
+          <p>{text.caption}</p>
+          <div class="shots">
+            {sample.previews.map((stem, index) => (
+              <figure class="letter-shot">
+                <Art
+                  src={getPreview(stem)}
+                  alt={text.pages[index].alt}
+                  widths={[420, 760]}
+                  sizes={sample.previews.length > 1 ? "(min-width: 800px) 40vw, 92vw" : "(min-width: 800px) 46vw, 92vw"}
+                  quality={78}
+                />
+                <figcaption>{text.pages[index].label}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <p class="fine">{copy.samples.paper}</p>
+          <p>
+            <a href={sample.pdf} download type="application/pdf">
+              {copy.samples.download}
+            </a>
+          </p>
+        </article>
+      );
+    })
+  }
+</div>

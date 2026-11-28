@@ -1,0 +1,58 @@
+---
+import Art from "../components/Art.astro";
+import Snow from "../components/Snow.astro";
+import { art } from "../lib/images.js";
+import { pagePath } from "../lib/routes.js";
+
+const { locale, pageId, copy } = Astro.props;
+const key = pageId === "story-magical" ? "magical" : "tell";
+const story = copy.stories[key];
+const image = key === "magical" ? art.village : art.pond;
+const imageAlt = key === "magical" ? copy.home.heroAlt : copy.home.pondAlt;
+---
+
+<article class="section page-intro">
+  <div class="wrap prose">
+    <h1>{story.title}</h1>
+    <p class="lede">{story.standfirst}</p>
+  </div>
+  <div class="wrap" style="margin: 1rem 0 1.4rem">
+    <div class="frame">
+      <Art
+        src={image}
+        alt={imageAlt}
+        widths={[640, 1200]}
+        sizes="(min-width: 900px) 1000px, 100vw"
+        quality={68}
+      />
+      <Snow />
+    </div>
+  </div>
+  <div class="wrap prose">
+    {
+      story.blocks.map((block) => {
+        if (block.type === "h") return <h2>{block.text}</h2>;
+        if (block.type === "p") return <p>{block.text}</p>;
+        return (
+          <ul>
+            {block.items.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        );
+      })
+    }
+    <div class="related">
+      <h2>{copy.stories.relatedTitle}</h2>
+      <ul>
+        {
+          copy.stories.related[key].map((link) => (
+            <li>
+              <a href={pagePath(locale, link.page)}>{link.label}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</article>
