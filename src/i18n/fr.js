@@ -149,6 +149,12 @@ export const fr = {
         points: ["Pas encore en vente", "Les quatre mêmes langues quand il sera prêt"],
       },
     },
+    video: {
+      title: "Exemple de Message magique",
+      caption: "Exemple de Message magique : le père Noël salue une enfant prénommée Emma. Chaque vidéo est faite pour votre enfant, avec son prénom. (Exemple présenté en anglais.)",
+      label: "Exemple de Message magique : le père Noël salue Emma, en anglais. Chaque vidéo est faite pour votre enfant, avec son prénom.",
+      homeLink: "Le voir avec les forfaits",
+    },
   },
   samples: {
     paper: "Format lettre (8,5 × 11 po), le papier habituel au Canada. S’imprime aussi sur du A4 avec une petite marge.",

@@ -1,5 +1,6 @@
 ---
 import PackageCards from "../components/PackageCards.astro";
+import SampleVideo from "../components/SampleVideo.astro";
 import { pagePath } from "../lib/routes.js";
 import { gumroadUrl, packages } from "../lib/site.js";
 
@@ -15,6 +16,11 @@ const anyLive = packages.some((item) => gumroadUrl(item.gumroadKey));
     <p>{copy.packages.giftLine}</p>
     <p class="fine">{copy.price.usd}</p>
     <PackageCards locale={locale} copy={copy} />
+    <SampleVideo
+      title={copy.packages.video.title}
+      caption={copy.packages.video.caption}
+      label={copy.packages.video.label}
+    />
     <div class="note" style="margin-top:1.4rem">
       <h2>{copy.packages.checkoutTitle}</h2>
       <p>{copy.packages.checkout}</p>

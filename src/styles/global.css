@@ -270,6 +270,36 @@ a:hover { color: var(--berry); }
   border-style: dashed;
 }
 
+.sample-video {
+  margin-top: 1.4rem;
+  max-width: 720px;
+}
+
+.sample-video-compact {
+  max-width: 420px;
+}
+
+.sample-video h3 {
+  font-family: Fraunces, Georgia, serif;
+}
+
+.sample-video video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 18px;
+  background: #1a2744;
+  box-shadow: var(--shadow);
+}
+
+.sample-video figcaption {
+  margin-top: 0.55rem;
+  color: var(--ink-soft);
+  max-width: 65ch;
+}
+
+#magical-message { scroll-margin-top: 5.5rem; }
+
 .hero-art { position: relative; margin: 0.4rem; }
 
 .frame {

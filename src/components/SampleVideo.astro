@@ -1,0 +1,26 @@
+---
+/**
+ * Sample of Santa's Magical Message. The file is static in public/samples/
+ * and is not run through the image optimizer.
+ */
+const { title, caption, label, linkHref, linkText, compact = false } = Astro.props;
+---
+
+<div class:list={["sample-video", { "sample-video-compact": compact }]} id={compact ? undefined : "magical-message"}>
+  <h3>{title}</h3>
+  <figure>
+    <video
+      controls
+      preload="none"
+      playsinline
+      poster="/samples/magical-message-poster.jpg"
+      width="1280"
+      height="720"
+      aria-label={label}
+    >
+      <source src="/samples/magical-message-sample.mp4" type="video/mp4" />
+    </video>
+    <figcaption>{caption}</figcaption>
+  </figure>
+  {linkHref && linkText && <p><a href={linkHref}>{linkText}</a></p>}
+</div>
