@@ -149,6 +149,12 @@ export const de = {
         points: ["Noch nicht erhältlich", "Dieselben vier Sprachen, sobald sie da ist"],
       },
     },
+    video: {
+      title: "Beispiel der Magischen Botschaft",
+      caption: "Beispiel der Magischen Botschaft: Der Weihnachtsmann begrüßt ein Kind namens Emma. Jedes Video wird für Ihr Kind mit seinem Namen gemacht. (Beispiel auf Englisch.)",
+      label: "Beispiel der Magischen Botschaft: Der Weihnachtsmann begrüßt Emma, auf Englisch. Jedes Video wird für Ihr Kind mit seinem Namen gemacht.",
+      homeLink: "Bei den Paketen ansehen",
+    },
   },
   samples: {
     paper: "Letter-Format (8,5 × 11 Zoll), das übliche Papier in Kanada. Der Druck auf A4 gelingt mit einem schmalen Rand.",

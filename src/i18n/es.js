@@ -149,6 +149,12 @@ export const es = {
         points: ["Aún no está a la venta", "Los mismos cuatro idiomas cuando se abra"],
       },
     },
+    video: {
+      title: "Muestra del Mensaje mágico",
+      caption: "Muestra del Mensaje mágico: Papá Noel saluda a una niña llamada Emma. Cada vídeo se hace para su hijo o hija, con su nombre. (La muestra está en inglés.)",
+      label: "Muestra del Mensaje mágico: Papá Noel saluda a Emma, en inglés. Cada vídeo se hace para su hijo o hija, con su nombre.",
+      homeLink: "Verlo con los paquetes",
+    },
   },
   samples: {
     paper: "Tamaño carta (8,5 × 11 pulgadas), el papel habitual en Canadá. También se imprime en A4 con un margen estrecho.",

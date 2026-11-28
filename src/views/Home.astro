@@ -2,6 +2,7 @@
 import Art from "../components/Art.astro";
 import PackageCards from "../components/PackageCards.astro";
 import SampleCards from "../components/SampleCards.astro";
+import SampleVideo from "../components/SampleVideo.astro";
 import Snow from "../components/Snow.astro";
 import { art } from "../lib/images.js";
 import { pagePath } from "../lib/routes.js";
@@ -83,6 +84,14 @@ const { locale, copy } = Astro.props;
     <p class="lede">{copy.home.packagesIntro}</p>
     <p class="fine">{copy.price.usd}</p>
     <PackageCards locale={locale} copy={copy} />
+    <SampleVideo
+      compact
+      title={copy.packages.video.title}
+      caption={copy.packages.video.caption}
+      label={copy.packages.video.label}
+      linkHref={`${pagePath(locale, "packages")}#magical-message`}
+      linkText={copy.packages.video.homeLink}
+    />
   </div>
 </section>
 

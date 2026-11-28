@@ -149,6 +149,12 @@ export const en = {
         points: ["Not for sale yet", "The same four languages when it opens"],
       },
     },
+    video: {
+      title: "Sample Magical Message",
+      caption: "Sample Magical Message: Santa greets a child named Emma. Each video is made for your child by name. (Sample shown in English.)",
+      label: "Sample Magical Message: Santa greets a child named Emma, in English. Each video is made for your child by name.",
+      homeLink: "See it with the packages",
+    },
   },
   samples: {
     paper: "Letter size (8.5 × 11 in), the usual paper in Canada. It also prints on A4 with a slim margin.",
