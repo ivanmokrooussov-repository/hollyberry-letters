@@ -31,10 +31,10 @@ export const defaultLocale = "en";
  * The same link is used on the Packages page and, for the starter letter, on the Letter library page.
  */
 export const gumroad = {
-  letterToSanta: "",
-  starter: "",
-  personal: "",
-  surprise: "",
+  letterToSanta: "https://mokrooussov.gumroad.com/l/letter-to-santa",
+  starter: "https://mokrooussov.gumroad.com/l/starter-letter",
+  personal: "https://mokrooussov.gumroad.com/l/personal-letter",
+  surprise: "https://mokrooussov.gumroad.com/l/special-surprise",
   magicalMessage: "",
 };
 
