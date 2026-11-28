@@ -213,7 +213,8 @@ export const es = {
     ],
     comingSoon: "Los enlaces de tiendas llegarán pronto.",
     disclosureTitle: "Aviso de enlaces de afiliados",
-    disclosure: "Algunos enlaces de esta página pueden ser de afiliados. Si compra a través de ellos, podemos recibir una comisión, sin costo extra para usted. Cuando se publican, esos enlaces son para padres y llevan rel=\"sponsored\". Nunca aparecen dentro de una carta ni en una frase pensada para leerle a un niño como si la hubiera dicho Papá Noel.",
+    disclosure: "Los enlaces de tiendas de esta página llevan a búsquedas en Amazon.ca. Son enlaces de afiliados. Si compra a través de ellos, podemos recibir una comisión, sin costo extra para usted. Están pensados para padres, llevan rel=\"sponsored\" y se abren en una pestaña nueva. Nunca aparecen dentro de una carta ni en una frase pensada para leerle a un niño como si la hubiera dicho Papá Noel.",
+    amazon: "Como Asociado de Amazon, gano por compras que cumplen los requisitos. As an Amazon Associate I earn from qualifying purchases.",
     disclosureLink: "Leer el aviso completo",
     categories: {
       books: {
@@ -513,8 +514,8 @@ export const es = {
       {
         heading: "Cuándo un enlace es de afiliado",
         paragraphs: [
-          "Si añadimos un enlace de tienda, puede ser un enlace de afiliado. Si usted compra a través de él, podemos recibir una comisión. Usted no paga más por eso. El enlace queda marcado para los navegadores con rel=\"sponsored noopener\".",
-          "Ahora mismo esas listas pueden estar vacías. Una lista vacía se muestra como «próximamente», no como una tienda falsa.",
+          "Los enlaces de ideas de regalos son búsquedas en Amazon.ca. Si compra a través de uno, podemos recibir una comisión, sin costo extra para usted. Como Asociado de Amazon, gano por compras que cumplen los requisitos. As an Amazon Associate I earn from qualifying purchases. Cada enlace lleva rel=\"sponsored noopener\" y se abre en una pestaña nueva.",
+          "Una categoría sin enlace diría «próximamente», no mostraría una tienda falsa. Estos enlaces nunca se colocan dentro de una carta.",
         ],
         list: [],
       },

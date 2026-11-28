@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 node scripts/check-i18n.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 node scripts/check-i18n.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build && cp _worker.js dist/_worker.js",
     "preview": "astro preview",
     "prepare-art": "node scripts/prepare-art.mjs",
     "check:i18n": "node scripts/check-i18n.mjs"

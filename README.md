@@ -29,6 +29,8 @@ Direct Upload (what this site is set up for):
 3. Upload the **`dist`** folder (the files inside it, not a zip of the whole project).
 4. Name the project `hollyberry-letters`, then attach the custom domain `hollyberryletters.com`.
 
+The file `_worker.js` is the Pages Function already used in production (video range requests). `npm run build` copies it to `dist/_worker.js`, which is where Cloudflare Pages advanced mode reads it. Do not edit a second copy.
+
 If you later connect the Git repository instead of uploading by hand, use the same two settings:
 
 - Build command: `npm run build`

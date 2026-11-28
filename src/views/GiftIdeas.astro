@@ -31,6 +31,7 @@ const keys = ["books", "artSupplies", "cozyPajamas", "familyGames", "winterFun"]
     <div class="disclosure">
       <h2>{copy.gifts.disclosureTitle}</h2>
       <p>{copy.gifts.disclosure}</p>
+      <p>{copy.gifts.amazon}</p>
       <p><a href={pagePath(locale, "affiliate")}>{copy.gifts.disclosureLink}</a></p>
     </div>
     <div class="gift-grid" style="margin-top:1.2rem">
@@ -48,7 +49,7 @@ const keys = ["books", "artSupplies", "cozyPajamas", "familyGames", "winterFun"]
                 <ul class="link-list">
                   {links.map((link) => (
                     <li>
-                      <a href={link.url} rel="sponsored noopener noreferrer" target="_blank">
+                      <a href={link.url} rel="sponsored noopener" target="_blank">
                         {link.label}
                         <span class="visually-hidden"> {copy.price.newTab}</span>
                       </a>
