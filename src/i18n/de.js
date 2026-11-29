@@ -101,7 +101,7 @@ export const de = {
     closeCta: "Pakete ansehen",
   },
   packages: {
-    intro: "Jeder Brief ist ein PDF zum Ausdrucken zu Hause. Persönliche Briefe werden innerhalb von {hours} Stunden per E-Mail zugeschickt. Bestellen Sie bis zum {date} {year}, wenn der Brief vor Weihnachten ankommen soll.",
+    intro: "Jeder Brief ist ein PDF zum Ausdrucken zu Hause. Persönliche Briefe werden innerhalb von {hours} Stunden per E-Mail zugeschickt. Bestellen Sie bis zum {date} {year}, wenn der Brief vor Weihnachten ankommen soll. Die Magische Botschaft vom Weihnachtsmann ist ein Video: das MP4 kommt innerhalb von 48 Stunden per E-Mail, auf Englisch oder Französisch. Bestellen Sie dieses bis zum 21. Dezember.",
     giftLine: "Der Brief verspricht kein bestimmtes Geschenk.",
     checkoutTitle: "Wonach Eltern gefragt werden",
     checkout: "Für den persönlichen Brief und die besondere Überraschung fragt die Gumroad-Kasse nach dem Vornamen des Kindes, dem Alter, den Interessen, den Erfolgen, den Wünschen und der Sprache des Briefes: Englisch, Französisch, Deutsch oder Spanisch. Nutzen Sie Ihre eigene E-Mail, damit das PDF bei Ihnen ankommt. Wir fragen nicht nach der E-Mail eines Kindes. Die kostenlose Druckseite und der Brief mit Namensfeld brauchen keine Geschichte über das Kind.",
@@ -144,9 +144,9 @@ export const de = {
       },
       magical: {
         name: "Magische Botschaft vom Weihnachtsmann",
-        badge: "Audio / Video",
-        summary: "Eine gesprochene oder gefilmte Botschaft vom Weihnachtsmann. Wir arbeiten noch daran, deshalb kann man sie noch nicht kaufen.",
-        points: ["Noch nicht erhältlich", "Dieselben vier Sprachen, sobald sie da ist"],
+        badge: "Persönliches Video",
+        summary: "Ein persönliches Video, in dem der Weihnachtsmann Ihr Kind mit Namen anspricht.",
+        points: ["MP4 per E-Mail innerhalb von 48 Stunden", "Auf Englisch oder Französisch", "Bestellen bis zum 21. Dezember"],
       },
     },
     video: {

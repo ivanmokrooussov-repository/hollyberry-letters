@@ -35,7 +35,7 @@ export const gumroad = {
   starter: "https://mokrooussov.gumroad.com/l/starter-letter",
   personal: "https://mokrooussov.gumroad.com/l/personal-letter",
   surprise: "https://mokrooussov.gumroad.com/l/special-surprise",
-  magicalMessage: "",
+  magicalMessage: "https://mokrooussov.gumroad.com/l/magical-message",
 };
 
 /**
@@ -69,7 +69,7 @@ export const packages = [
   {
     id: "magical",
     gumroadKey: "magicalMessage",
-    priceUsd: null,
+    priceUsd: 9.99,
   },
 ];
 
