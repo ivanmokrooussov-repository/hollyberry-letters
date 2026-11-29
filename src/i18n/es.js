@@ -101,7 +101,7 @@ export const es = {
     closeCta: "Ver los paquetes",
   },
   packages: {
-    intro: "Cada carta es un PDF para imprimir en casa. Las cartas personalizadas se envían por correo electrónico en un plazo de {hours} horas. Pida antes del {date} de {year} si desea recibirla antes de Navidad.",
+    intro: "Cada carta es un PDF para imprimir en casa. Las cartas personalizadas se envían por correo electrónico en un plazo de {hours} horas. Pida antes del {date} de {year} si desea recibirla antes de Navidad. El Mensaje mágico de Papá Noel es un vídeo: el MP4 se envía por correo en un plazo de 48 horas, en inglés o en francés. Pida ese antes del 21 de diciembre.",
     giftLine: "La carta no promete ningún regalo concreto.",
     checkoutTitle: "Qué se les pide a los padres",
     checkout: "En la Carta personal de Papá Noel y en la Sorpresa especial, el pago en Gumroad pide el nombre del niño, la edad, los intereses, los logros, los deseos y el idioma de la carta: inglés, francés, alemán o español. Use su propio correo para recibir el PDF. No pedimos el correo de un niño. La página gratis y la carta para completar el nombre no necesitan un relato sobre el niño.",
@@ -144,9 +144,9 @@ export const es = {
       },
       magical: {
         name: "Mensaje mágico de Papá Noel",
-        badge: "Audio / vídeo",
-        summary: "Un mensaje hablado o en vídeo de Papá Noel. Todavía lo estamos preparando, así que aún no se puede comprar.",
-        points: ["Aún no está a la venta", "Los mismos cuatro idiomas cuando se abra"],
+        badge: "Vídeo personalizado",
+        summary: "Un vídeo personalizado en el que Papá Noel habla a su hijo o hija por su nombre.",
+        points: ["MP4 enviado por correo en un plazo de 48 horas", "En inglés o en francés", "Pídalo antes del 21 de diciembre"],
       },
     },
     video: {

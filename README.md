@@ -48,7 +48,7 @@ Almost every business change lives in **`site.config.mjs`**.
 | Starter fill-in-name letter ($2.99) | `gumroad.starter` | “Coming soon” on Packages and on the Letter library |
 | Santa’s Personal Letter ($4.99) | `gumroad.personal` | “Coming soon” |
 | Santa’s Special Surprise ($7.99) | `gumroad.surprise` | “Coming soon” |
-| Santa’s Magical Message (audio/video) | `gumroad.magicalMessage` | “Coming soon” (leave this empty until the message exists) |
+| Santa’s Magical Message ($9.99) | `gumroad.magicalMessage` | Already set. MP4 within 48 hours, English or French, order by December 21 |
 | Shop links on Gift ideas | `affiliateLinks` | The category stays, and the line says “coming soon” |
 | Contact address | `contactEmail` | Already set to `hello@hollyberryletters.com` |
 | Public site address | `site.url` | Already `https://hollyberryletters.com` |

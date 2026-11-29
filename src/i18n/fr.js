@@ -101,7 +101,7 @@ export const fr = {
     closeCta: "Voir les forfaits",
   },
   packages: {
-    intro: "Chaque lettre est un PDF à imprimer à la maison. Les lettres personnalisées sont envoyées par courriel dans les {hours} heures. Commandez d’ici le {date} {year} pour une livraison avant Noël.",
+    intro: "Chaque lettre est un PDF à imprimer à la maison. Les lettres personnalisées sont envoyées par courriel dans les {hours} heures. Commandez d’ici le {date} {year} pour une livraison avant Noël. Le Message magique du père Noël est une vidéo : le MP4 est envoyé par courriel dans les 48 heures, en anglais ou en français. Commandez-le d’ici le 21 décembre.",
     giftLine: "La lettre ne promet aucun cadeau précis.",
     checkoutTitle: "Ce qu’on demande aux parents",
     checkout: "Pour la Lettre personnelle du père Noël et la Surprise spéciale, la caisse Gumroad demande le prénom de l’enfant, son âge, ses intérêts, ses réussites, ses souhaits et la langue de la lettre : anglais, français, allemand ou espagnol. Utilisez votre propre courriel pour recevoir le PDF. Nous ne demandons pas le courriel d’un enfant. La page gratuite et la lettre à compléter n’exigent pas de récit sur l’enfant.",
@@ -144,9 +144,9 @@ export const fr = {
       },
       magical: {
         name: "Message magique du père Noël",
-        badge: "Audio / vidéo",
-        summary: "Un message parlé ou en vidéo du père Noël. Nous le préparons encore : on ne peut pas l’acheter.",
-        points: ["Pas encore en vente", "Les quatre mêmes langues quand il sera prêt"],
+        badge: "Vidéo personnalisée",
+        summary: "Une vidéo personnalisée du père Noël qui parle à votre enfant en le nommant.",
+        points: ["MP4 envoyé par courriel dans les 48 heures", "En anglais ou en français", "À commander d’ici le 21 décembre"],
       },
     },
     video: {

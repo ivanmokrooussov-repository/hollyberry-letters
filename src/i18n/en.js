@@ -101,7 +101,7 @@ export const en = {
     closeCta: "See the packages",
   },
   packages: {
-    intro: "Every letter is a digital PDF you can print at home. Personalized letters are emailed within {hours} hours. Order by {date}, {year}, for delivery before Christmas.",
+    intro: "Every letter is a digital PDF you can print at home. Personalized letters are emailed within {hours} hours. Order by {date}, {year}, for delivery before Christmas. Santa’s Magical Message is a video: the MP4 is emailed within 48 hours, in English or French. Order that one by December 21.",
     giftLine: "The letter does not promise any particular gift.",
     checkoutTitle: "What parents are asked",
     checkout: "For Santa’s Personal Letter and Santa’s Special Surprise, Gumroad’s checkout asks for the child’s first name, age, interests, achievements, wishes, and the letter language: English, French, German, or Spanish. Use your own email so the PDF comes to you. We do not ask for a child’s email. The free printable and the fill-in-name letter do not need a story about your child.",
@@ -144,9 +144,9 @@ export const en = {
       },
       magical: {
         name: "Santa’s Magical Message",
-        badge: "Audio / video",
-        summary: "A spoken or video message from Santa. We are still making this one, so you cannot buy it yet.",
-        points: ["Not for sale yet", "The same four languages when it opens"],
+        badge: "Personalized video",
+        summary: "A personalized video of Santa speaking to your child by name.",
+        points: ["MP4 emailed within 48 hours", "Available in English or French", "Order by December 21"],
       },
     },
     video: {
