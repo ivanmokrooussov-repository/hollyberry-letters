@@ -53,23 +53,23 @@ export const packages = [
   {
     id: "starter",
     gumroadKey: "starter",
-    priceUsd: 2.99,
+    priceUsd: 1.00,
   },
   {
     id: "personal",
     gumroadKey: "personal",
-    priceUsd: 4.99,
+    priceUsd: 1.99,
   },
   {
     id: "surprise",
     gumroadKey: "surprise",
-    priceUsd: 7.99,
+    priceUsd: 2.99,
     featured: true,
   },
   {
     id: "magical",
     gumroadKey: "magicalMessage",
-    priceUsd: 9.99,
+    priceUsd: 3.99,
   },
 ];
 
@@ -106,7 +106,7 @@ export const samples = [
 export const libraryLetters = [
   {
     id: "fill-in-name",
-    priceUsd: 2.99,
+    priceUsd: 1.00,
     /** Uses gumroad.starter so you only paste that link once. Or set gumroadUrl to override it. */
     gumroadKey: "starter",
     gumroadUrl: "",

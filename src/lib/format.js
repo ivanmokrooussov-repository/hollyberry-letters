@@ -15,7 +15,8 @@ const currencyDisplay = {
 };
 
 export function formatMoney(locale, amount) {
-  const digits = Number.isInteger(amount) ? 0 : 2;
+  // Zero stays “US$0”. Any other amount keeps cents, so 1 formats as 1.00.
+  const digits = amount === 0 ? 0 : 2;
   return new Intl.NumberFormat(intlLocale[locale], {
     style: "currency",
     currency: "USD",
