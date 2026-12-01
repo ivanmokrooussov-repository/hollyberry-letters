@@ -45,10 +45,10 @@ Almost every business change lives in **`site.config.mjs`**.
 | What to fill in | Where | Empty means |
 | --- | --- | --- |
 | Free printable “Letter to Santa” | `gumroad.letterToSanta` | Button says “Coming soon” |
-| Starter fill-in-name letter ($2.99) | `gumroad.starter` | “Coming soon” on Packages and on the Letter library |
-| Santa’s Personal Letter ($4.99) | `gumroad.personal` | “Coming soon” |
-| Santa’s Special Surprise ($7.99) | `gumroad.surprise` | “Coming soon” |
-| Santa’s Magical Message ($9.99) | `gumroad.magicalMessage` | Already set. MP4 within 48 hours, English or French, order by December 21 |
+| Starter fill-in-name letter ($1.00) | `gumroad.starter` | “Coming soon” on Packages and on the Letter library |
+| Santa’s Personal Letter ($1.99) | `gumroad.personal` | “Coming soon” |
+| Santa’s Special Surprise ($2.99) | `gumroad.surprise` | “Coming soon” |
+| Santa’s Magical Message ($3.99) | `gumroad.magicalMessage` | Already set. MP4 within 48 hours, English or French, order by December 21 |
 | Shop links on Gift ideas | `affiliateLinks` | The category stays, and the line says “coming soon” |
 | Contact address | `contactEmail` | Already set to `hello@hollyberryletters.com` |
 | Public site address | `site.url` | Already `https://hollyberryletters.com` |
